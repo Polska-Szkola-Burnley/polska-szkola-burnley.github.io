@@ -2,7 +2,7 @@
 title: Dzień Nauczyciela 2026
 description: W ostatnią sobotę, tj. 17.10.2026, obchodziliśmy Dzień Nauczyciela. Akademia rozpoczęła się ślubowaniem uczniów klasy 1 i studentów klas starszych.
 date: 2026-10-26T19:45:25.367Z
-draft: false``
+draft: false
 categories:
     - wydarzenia
 authors:

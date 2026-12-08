@@ -286,3 +286,35 @@ html_block = '''
   <object data="https://lh3.googleusercontent.com/pw/AP1GczODerzNmaGgpl1CQJCQL9nP-Ye9_Jm_ZZEvsykxb-7vuq3KbmBEZEnxOZUe4BZuq1jCetq9svdH26aIR-pBgwt8r2vvPOnN1CyuC5wFwKsMKlLnorg=w1920-h1080"></object>
 </div>
 '''
+
+[MarszNiepodleglosci2026]
+html_block='''
+<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
+<div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
+  data-link="https://photos.google.com/share/AF1QipMc7w8YNKqS8dX2ZmxhqdF6o3kthgjUlhuG2VjK7jSJdSnk0TZjOZWnEbkluXQc8A?key=T0NlMC0tTmZERWlERzFqMkdYXzdubGJZUzVSa3l3"
+  data-title="11 listopada - Marsz · Tuesday, Dec 8 📸"
+  data-description="Shared album · Tap to view!">
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczOP1CuRCuW-9pzK3mmcyaw5lH2rMghSUI_WtKxPhh4CQx4yn7ZyyRYSewQNI4UZRQmkVd2foThXMaqISBdGb7qHQDNsuicWD61rF5ejn3w7kIC7lvU=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczNNCLchgcfVGNCQAwBCaZmZGdo2y4YPwyls7ZVuw6BO7dvXBAUDNKUPt5GzEeJqs3hF86XzfHC-5Yx3dGOGvl34gtl_FNK661OnIaNjf4jRl18HVDc=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczNbVY980Ppu1V5zibekOJYnPPpEFm3unxJhaMgE__sjDlvsw2iUutbPFnv-oR963Xs3MTQW_A1IEmrLt63GJrAlHceuO1DGGQyEs1WooT69CacXC50=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczOLGY-FNtQsNwXZ2BEVOOcbD0r6njpQ95JZw_DqRk8dfbhbYN-rmq9-IRxIk6SlJ0akhlCBNfWFdscqPkvdhAj6Qmy9BKgv7rtoDUz9VvXv0lS9XQE=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczMT_AaR0Ryg-Pcx7Ly47JZ4PKEmR8qVJB4CMh75LTTASZHFXe5qhq5CjjgpBy3faACdzIl3RhcwFNJN3qZuk3Rba3nkb3z2N26hOIsLmO-M-i66LV0=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczNhZ83Z3fvkbHTZy-8fXPcUZJegDnku8fPrp4QKiXH_dOSpPGswfbfTBWEZcH2zL2u7yjYLwP8aIoxbSxkl4Ezo4RQWiMe0fDrx99z47Qf5hbU_o8U=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczOp1cwuWHJmDzjjO2ZEK2OVyys0CWnzyzgbrYy8WzDtw2tRlwEM4eQMYre0-d7uw7VMk22m0ASUmcOSZEyqlBYko2UJ-TQPWFTbUknlJytjHjhxUo4=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczMiuisqIT1ep8VBH4-B0Df4Pv3cjDodNlS-PIchomR404pFXUYdOCG7by5nMGQCzC2BtVCZiuwFunDdDf6gw-NAVCCC8wOyRS-DPBOUZTsHRoWqe9Y=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczPglfDHGArEe6202PQUT_CDdzJI8zrcOpTiEygGVO_XwVtKUSg93ztbQq8dzfvxnNiJgpWlUvsigOhVDTquMzRTAM68TqjsUz5xJ8wLI0H2nRjQwdU=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczN6WYu9cv7iK6SiPDiik57MKMv31SQEIJH4xp-gwZdW4CiRZrPLVSC3z6nPR5cQIPdyNqE7ADUvHdlmfjaj8exCIJnCQj-keNHvUiK2FP_eTlLoTkg=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczPyzM3RUfxuVcwcTSHSq8VLF0HOeLWZl-1mmYb4dNKnP50AUjai06L2WpXAg3SrznBjbTmtsMkrotKQizMgE82QJeR7pMwKzoIVC05XQUtxI191Qe4=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczPJEexO49Ydf2pOO56Nkx59UGm2wAS9GKDqeHBadGoWrCl3OFazfLHuVlquZ1Qoey3jW8sfZKtsKm_s3mXzghDJraGBcMcSSId4rnQY3XGJzZrbigc=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczPH-au_clHEiBkqAgCXVsQb1ZBwhcdt6xKsQShCKkAA7q8NlocRgD6-69uhEImINSJNOqyFSE8QLaJOHkPUQ4rmILddmCCyjT2te0TFmXIWiEMk7Ec=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczNGbT6yhZG14T_E2zJQZsHPhgPNsjG9nXGd0lSsu6tglR5KRcZP3FK9q_HJebor3MXnpOTA9SVBkAfGMpvyxqz-TNOIMqIsjYRRuv_X4JDGLg0WbGI=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczOmEYnKvYYd4Hob8Ze0Soc8lG-sctxKObVSpNtxvMfBFybOpW7k7vCi2gDHtqz-inKhYOZdIyiw1myuDz30io_7YWISbx3c4FjSofXZuOQAKCiVqJk=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczN5JAzjestJi6VUm-YEbI-Lw8ynRLgRfFH-_XMKUUVxxUunULZ9Iug-tAjhb2JKAFD_rF1OdWj6Nk4X-Y6JX2vnM7P4ZhNZwN6KJ0Mwayp1pDtMTRQ=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczMNZKnNhPQZc-_mJuxUTL7BN-GKLhpqU4ss_J-q6YIH3Gcdk0Tx0z9vWy_d2899ZLaLfIouTLqZfyi_leDNnHGU8BuriYQCJeidoNfNVImqxCP9bCQ=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczMwBhtKPiOOeLfKL0aZ0Hf5kFQStoCZRzsE-N6eh2fHiUR9Lj83O_G7l_tJJAGw_AA7shRtYj6G_hP9emSGowpGz6_gJiD25x9NvwD_jUUfcnTb8kA=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczMXWakAlpn3U0com0-wAec1VUSZz-nMKEG221ZfJQnvQy7mTaG8xdtIL6Ggq9fzesePZnbMJOteG_dOsntxALtRHgjF-59NoU7nTuR8EE8tIARbUU0=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczOeydxKjRZzyaB6px_gRRWZDXE1NhZ3SGSO23M0xfnuy6xYdHSnlrZLrd6-sncNExCv8H-s3_N4b1tMsL6nF4bwGQOZVyFJH1S8aOFiP7iX0WN_IlQ=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczNc75K7oX_LfnSzcFFDxnOapypwjuZ7QXtuc38trXK1meIV34ciDBJuahb6_9_lFb4ZdsaiLCH6UO5aK7f8sww9O4khIjdy5iDEKc3_kJmae2H3Who=w1920-h1080"></object>
+  <object data="https://lh3.googleusercontent.com/pw/AP1GczNR1Gp7kvZmevBZYUy3neA4G1alP8eJecQTQdjG06Vx5b6RgT0CKz3mpgVDsQGqEzHRqHJ1lMq-LkXh7Nj_zplDGhaKi37EJrr9ogIwacqW6znmJQk=w1920-h1080"></object>
+</div>
+'''
