@@ -1,11 +1,43 @@
-<div style="display: flex; justify-content: center; margin: 1.5rem 0;">
-    <iframe src="https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F{{ .Get 0 }}%2F&show_text=false&width=267&t=0" 
-            width="267" 
-            height="476" 
-            style="border:none;overflow:hidden" 
-            scrolling="no" 
-            frameborder="0" 
-            allowfullscreen="true" 
-            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share">
-    </iframe>
-</div>
+{{- /* layouts/shortcodes/facebook-reel.html
+       Osadza film / reel z Facebooka przez plugin wideo (bez SDK, bez appId).
+       Użycie:
+         {{< facebook-reel id="1497485312290322" >}}
+         {{< facebook-reel 1497485312290322 title="Mikołajki" width="300" >}}
+         {{< facebook-reel id="..." consent="false" >}}  // ładuje od razu, bez kliknięcia
+       Reel musi być publiczny, inaczej player pokaże pusty / niedostępny film. */ -}}
+{{- $id      := .Get "id" | default (.Get 0) -}}
+{{- if not $id -}}
+  {{- errorf "facebook-reel: brak id reela, np. {{< facebook-reel id=\"1497485312290322\" >}}" -}}
+{{- end -}}
+{{- $width   := .Get "width"  | default "300" -}}
+{{- $height  := .Get "height" | default "533" -}}
+{{- $title   := .Get "title"  | default "Film na Facebooku" -}}
+{{- $consent := .Get "consent" | default "true" -}}
+{{- $href    := printf "https://www.facebook.com/reel/%s/" $id -}}
+{{- $src     := printf "https://www.facebook.com/plugins/video.php?href=%s&show_text=false&width=%s&height=%s" (urlquery $href) $width $height -}}
+<figure class="fb-reel" style="max-width:{{ $width }}px">
+  <div class="fb-reel__frame" style="aspect-ratio:{{ $width }} / {{ $height }}">
+    {{- if ne (lower $consent) "false" }}
+    <div class="fb-reel__consent">
+      <p class="fb-reel__note">Film jest osadzony z Facebooka. Kliknięcie połączy się z <code>facebook.com</code> i może przekazać dane Facebookowi zgodnie z jego polityką prywatności.</p>
+      <button type="button" class="btn btn-template-main fb-reel__button"
+              data-embed-src="{{ $src }}"
+              data-embed-title="{{ $title }}">
+        <i class="fab fa-facebook-f" aria-hidden="true"></i> Pokaż film
+      </button>
+      <a class="fb-reel__link" href="{{ $href }}" target="_blank" rel="noopener noreferrer">Otwórz na Facebooku</a>
+    </div>
+    <noscript>
+      <a class="fb-reel__link" href="{{ $href }}" target="_blank" rel="noopener noreferrer">Otwórz film na Facebooku</a>
+    </noscript>
+    {{- else }}
+    <iframe src="{{ $src }}" width="{{ $width }}" height="{{ $height }}"
+            style="border:none;overflow:hidden" scrolling="no" frameborder="0"
+            allowfullscreen="true"
+            allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            loading="lazy"
+            title="{{ $title }}"></iframe>
+    {{- end }}
+  </div>
+</figure>

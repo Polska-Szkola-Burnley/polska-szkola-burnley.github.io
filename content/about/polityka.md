@@ -58,4 +58,6 @@ Należy jednak pamiętać, że strona ładuje zasoby (czcionki, ikony, bibliotek
 
 Ponadto strona [Kalendarz wydarzeń](/dla-rodzicow/calendar) osadza kalendarz Google, który może zapisywać pliki cookie zgodnie z polityką prywatności Google.
 
+Niektóre wpisy na blogu zawierają filmy osadzone z Facebooka. Player Facebooka ładuje się dopiero po kliknięciu przycisku „Pokaż film” — do tego momentu strona nie łączy się z serwerami Facebooka. Po kliknięciu mogą zostać zapisane pliki cookie Facebooka zgodnie z jego polityką prywatności.
+
 Korzystanie z zasobów zewnętrznych nie wymaga zgody na profilowanie — nie gromadzimy danych o zachowaniu użytkowników i nie tworzymy profili. Wyłączenie JavaScript w przeglądarce ogranicza jedynie wygląd strony.
