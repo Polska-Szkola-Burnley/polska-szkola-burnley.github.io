@@ -189,6 +189,20 @@ iframe[src*="facebook.com/plugins"] {
     object-fit: cover !important;
 }
 
+/* Równa wysokość kart i jednolita długość zajawki na stronie głównej */
+.recent-posts .row {
+    display: flex;
+    flex-wrap: wrap;
+}
+.recent-posts .box-image-text.blog .intro {
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 6.6em;
+    margin-bottom: 16px;
+}
+
 /* 10. Usunięcie nadmiaru wielkich liter (ALL CAPS) dla lepszej czytelności */
 h1, h2, h3, h4, h5, h6,
 .h1, .h2, .h3, .h4, .h5, .h6,
@@ -317,8 +331,8 @@ html {
 .fb-reel__link {
     font-size: 13px;
 }
-/* 10. Świąteczny śnieg na stronie głównej */
-.snow-canvas {
+/* 10. Fajerwerki na stronie głównej */
+.fireworks-canvas {
     position: fixed;
     inset: 0;
     width: 100%;
@@ -326,7 +340,7 @@ html {
     pointer-events: none;
     z-index: 9990;
 }
-.snow-toggle {
+.fireworks-toggle {
     position: fixed;
     left: max(16px, env(safe-area-inset-left));
     bottom: max(16px, env(safe-area-inset-bottom));
@@ -346,11 +360,11 @@ html {
     opacity: .75;
     transition: opacity .2s, background .2s;
 }
-.snow-toggle:hover,
-.snow-toggle:focus-visible {
+.fireworks-toggle:hover,
+.fireworks-toggle:focus-visible {
     opacity: 1;
     background: rgba(0, 0, 0, .75);
 }
-.snow-toggle[aria-pressed="false"] {
+.fireworks-toggle[aria-pressed="false"] {
     opacity: .45;
 }
