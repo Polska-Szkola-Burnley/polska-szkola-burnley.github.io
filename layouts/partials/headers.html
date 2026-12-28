@@ -16,12 +16,12 @@
 
 {{ hugo.Generator }}
 
-<!-- Font -->
-<link href='//fonts.googleapis.com/css?family=Roboto:400,100,100italic,300,300italic,500,700,800' rel='stylesheet' type='text/css'>
+<!-- Fonts (self-hosted) -->
+<link href="{{ "vendor/fonts/fonts.css" | relURL }}" rel="stylesheet">
 
-<!-- Bootstrap and Font Awesome CSS -->
-<link rel="stylesheet" href="//use.fontawesome.com/releases/v6.6.0/css/all.css">
-<link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u" crossorigin="anonymous">
+<!-- Bootstrap and Font Awesome CSS (self-hosted) -->
+<link rel="stylesheet" href="{{ "vendor/fontawesome/css/all.min.css" | relURL }}">
+<link rel="stylesheet" href="{{ "vendor/bootstrap/bootstrap-3.4.1.min.css" | relURL }}">
 
 <!-- CSS animations  -->
 <link href="{{ "css/animate.css" | relURL }}" rel="stylesheet">
@@ -36,14 +36,6 @@
 <!-- Custom stylesheet - for your changes -->
 <link href="{{ "css/custom.css" | relURL }}?{{ now.Unix }}" rel="stylesheet">
 
-<!-- Responsivity for older IE -->
-{{ `
-  <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/html5shiv/3.7.2/html5shiv.min.js"></script>
-      <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script>
-  <![endif]-->
-` | safeHTML }}
-
 <!-- Favicon and Apple touch icons-->
 <link rel="shortcut icon" href="{{ "img/favicon.ico" | relURL }}" type="image/x-icon" />
 <link rel="apple-touch-icon" href="{{ "img/apple-touch-icon.png" | relURL }}" />
@@ -53,7 +45,7 @@
 <link href="{{ "css/owl.theme.css" | relURL }}" rel="stylesheet">
 
 <!-- lightbox2 galeria3 CSS -->
-<link href="/css/lightbox.css" rel="stylesheet">
+<link href="{{ "css/lightbox.min.css" | relURL }}" rel="stylesheet">
 
 <!-- RSS feed -->
 <link rel="alternate" href="{{ "/index.xml" | absURL }}" type="application/rss+xml" title="{{ .Site.Title }}">

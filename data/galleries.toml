@@ -1,7 +1,6 @@
 # data/galleries.toml
 [11listopada2025]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipOGb_VtO6TL-cKE3fcunu9e9n6V2AwgRNfu3kFvL4eCKfcCxue8SmzkRW5cMbcFvQ?key=bUNwNmpmWjFMOFpwazA4REZFS3JDOWQ0QmtjeTBR"
   data-background-color="#8ff0a4"
@@ -30,7 +29,6 @@ html_block = '''
 
 [wycieczka2025]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipN5L8VbzLg7JjiUKorMqUnDryUmrmhJO5OQ_ocd_5jfm4OAbA5mmm7_g1Pq3mtpew?key=VDEwQm50akJsajRpcVJZbF9qUnUtUEtRbDR4dF9n"
   data-background-color="#8ff0a4"
@@ -65,7 +63,6 @@ html_block = '''
 
 [dzien-nauczyciela-2025]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipO8Q6a_64Lio_GmQrffZn88BsmWGloGtffz7qetg4PQcbsM_4Er-mIzM35nt9iWZg?key=Y0s5NFAySkVCVENBUnh4UmFPRzFhN2VxR2Q3TVZn"
   data-background-color="#8ff0a4"
@@ -91,7 +88,6 @@ html_block = '''
 
 [Judo2025]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipPCRCDOIo3Hi2fXT6OdvgPpLYifis9mEeS2GPgHrvSJk7Ed9Ve-As1Zn3xciFeJow?key=bXpGNVp2Z09NRmw4OEt5SkNObWxyRHFEcUtpNXpB"
   data-background-color="#26a269"
@@ -107,7 +103,6 @@ html_block = '''
 
 [Mikolajki25]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipNN9eKLguns-Oqy_I86D4bOZE0iVlpi1gOgG2ny0cLjom73bIdVCtzgvyf8hTRiug?key=Ym9mTC1GWWtEeDc3VFRBbjNNMzduOTY3RXd6bUFR"
   data-title="Mikołajki25 · Saturday, Dec 6 📸"
@@ -126,7 +121,6 @@ html_block = '''
 
 [Wigilia2025]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipPbSI0lsLsvxdwLgwdh3q7cOvsZACI6k28pNLCKiqSyUpmOI7zda0pIDsBrfvHytw?key=NVE2XzFmLVdCb0dpVGsyT3c4Mm5PNDVCd2pWLU93"
   data-background-color="#26a269"
@@ -147,7 +141,6 @@ html_block = '''
 
 [Bon_naukowy_2025]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipN2VBGchLs2Kzwu6c48r5Y1ffPZ0eZj-879WWMnb9e8YI7wX1Osr6te3-DPtbQ4XA?key=Z1FKNEdUTFNmS284ZnZzOEVtOFlGcnhyRUIxOHZR"
   data-background-color="#813d9c"
@@ -162,7 +155,6 @@ html_block = '''
 '''
 [Zakonczenie26]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-carousel-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipP-6Oc50gu_A2kNnWpodMgaSYuF-tnWznT7MKrnwyXPLr3GbXzd3zwo897H7dekFA?key=QnowaXpLRU5WTlFDRjRsZTZrNUpOZjB5YkUzU0NR"
   data-title="Zakończenie roku szkolnego 2025/2026"
@@ -214,7 +206,6 @@ html_block = '''
 '''
 [Polskosc_jest_darem]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipPYwewBdgRxv_YU0W0dU8HZJrIuyR-dDI1KHXDqOYw3oYSqE-sQW9l2EB3VzE9eug?key=OUF2OWx0bWJudjRPbko5ZjMyZ3JmN2VyQnRiQWVn"
   data-title="3 maj 2026 · Wednesday, May 6 📸"
@@ -259,7 +250,6 @@ html_block = '''
 '''
 [Dzien_Nauczyciela_2026]
 html_block = '''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipOQYZhCwHUBuUox1PF2hGCeHi1b94T-nnLnCGnUCSC89Mkr8rz8R6DovFcnYA6EGw?key=LUNvM3FYd0g0MWdaa0NEb2s5Q0NSWmdrV0I5Smd3"
   data-title="Dzień Nauczyciela 2026 · Monday, Oct 26 📸"
@@ -289,7 +279,6 @@ html_block = '''
 
 [MarszNiepodleglosci2026]
 html_block='''
-<script src="https://cdn.jsdelivr.net/npm/publicalbum@latest/embed-ui.min.js" async></script>
 <div class="pa-gallery-player-widget" style="width:100%; height:480px; display:none;"
   data-link="https://photos.google.com/share/AF1QipMc7w8YNKqS8dX2ZmxhqdF6o3kthgjUlhuG2VjK7jSJdSnk0TZjOZWnEbkluXQc8A?key=T0NlMC0tTmZERWlERzFqMkdYXzdubGJZUzVSa3l3"
   data-title="11 listopada - Marsz · Tuesday, Dec 8 📸"

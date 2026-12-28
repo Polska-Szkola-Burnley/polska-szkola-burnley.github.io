@@ -13,8 +13,9 @@
   {{/* Wstawia cały blok HTML z pliku data */}}
   {{ $gallery.html_block | safeHTML }}
 
-  {{/* Ten skrypt jest już w bloku HTML, ale zostawiamy logikę na przyszłość, gdybyś chciał ją zmienić */}}
+  {{/* Lokalna biblioteka PublicAlbum (self-hosted) */}}
   {{ if not ($.Page.Scratch.Get "publicAlbumScriptLoaded") }}
+    <script src="{{ "vendor/publicalbum/embed-ui.min.js" | relURL }}" async></script>
     {{ $.Page.Scratch.Set "publicAlbumScriptLoaded" true }}
   {{ end }}
 {{ end }}
